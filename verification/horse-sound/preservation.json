@@ -1,0 +1,8 @@
+{
+  "changed": [
+    "src/horse/HorseApp.jsx",
+    "src/horse/fragments.js",
+    "src/horse/audio.js"
+  ],
+  "other_chapters_sensor_code_media_navigation_unchanged": true
+}

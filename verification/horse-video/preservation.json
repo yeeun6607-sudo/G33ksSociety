@@ -1,0 +1,13 @@
+{
+  "protectedSourceCount": 26,
+  "changed": [],
+  "originalVideoByteIdentical": true,
+  "sha256": "31a4b6c205731e11aefa72818db54a030831a2e50d21d26be9e1d2020fab1e98",
+  "unchangedHorseModules": [
+    "src/horse/input.js",
+    "src/horse/audio.js",
+    "src/horse/config.js",
+    "src/horse/stretch.js",
+    "src/horse/horse.css"
+  ]
+}

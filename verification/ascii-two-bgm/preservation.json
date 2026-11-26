@@ -1,0 +1,9 @@
+{
+  "changed": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/config.js",
+    "src/ascii/audio.js",
+    "public/ascii/audio/READ-ME.txt"
+  ],
+  "existing_music_visuals_tracking_physics_other_chapters_unchanged": true
+}

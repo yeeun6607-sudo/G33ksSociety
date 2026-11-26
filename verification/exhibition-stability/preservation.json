@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "backup": "/Users/user/Desktop/graduation_1116-before-stability-20261119-095705",
+  "existingFilesChanged": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/config.js",
+    "src/ascii/tracking.js",
+    "src/ascii/audio.js",
+    "src/boy/useLaugh.jsx",
+    "src/boy/BoyApp.jsx",
+    "src/boy/laugh.js",
+    "src/horse/HorseApp.jsx",
+    "src/horse/audio.js"
+  ],
+  "newSourceFiles": [
+    "src/audio/activation.js"
+  ],
+  "missing": [],
+  "publicFilesUnchanged": 27,
+  "scriptsUnchanged": [
+    "scripts/package-windows.py",
+    "scripts/start-chapter1.ps1",
+    "scripts/stop-chapter1.ps1",
+    "scripts/check-ascii-assets.mjs",
+    "scripts/boy-laugh-upload.mjs",
+    "scripts/serve.mjs",
+    "deliverables/G33ks-Chapter1-Windows-20261118-082340/STOP-CHAPTER1.cmd",
+    "deliverables/G33ks-Chapter1-Windows-20261118-082340/START-EXHIBITION.cmd",
+    "deliverables/G33ks-Chapter1-Windows-20261118-082340/RESTART-CHAPTER1.cmd",
+    "deliverables/G33ks-Chapter1-Windows-20261118-082340/START-CHAPTER1.cmd",
+    "STOP-CHAPTER1.cmd",
+    "INSTALL-WINDOWS.cmd",
+    "START-EXHIBITION.cmd",
+    "RESTART-CHAPTER1.cmd",
+    "START-CHAPTER1.cmd",
+    "MAKE-WINDOWS-ZIP.command"
+  ],
+  "protectedSerialUnchanged": [
+    "src/devices/DirectSerial.js",
+    "src/horse/inputRouter.js"
+  ],
+  "visualRendererShaderPhysicsAndCssUnchanged": true,
+  "sensorCallbackLinesUnchanged": true,
+  "distUnchanged": true,
+  "existingDeliverablesUnchanged": true,
+  "windowsZip": "/Users/user/Desktop/graduation_1116/deliverables/G33ks-Chapter1-Windows-20261118-082340.zip",
+  "zipSha256": "88f7ee07526a97f04b664b83672d3a597b4f1423b3c7ce6c28c2f8dd0fef7d2f",
+  "backupZipHashMatches": true,
+  "newWindowsZipCreated": false
+}

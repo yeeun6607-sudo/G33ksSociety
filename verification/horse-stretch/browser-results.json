@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "results": [
+    "First HIT is short and immediate; all five controls available",
+    "Repeated HIT increases length/density; horse pixels unchanged; strands retain exact source RGB and remain parallel",
+    "IDLE shortens trails, HIT cancels contraction, final canvas exactly matches IDLE",
+    "12-second inactivity watchdog and configured contraction duration verified",
+    "Saved settings survive reload",
+    "Image replacement persists; invalid file preserves artwork; original can be restored",
+    "115200 serial with split packets; chapter 03 isolation; chapter 02 broadcast unchanged; BOY IDLE pixels identical",
+    "Exhibition hides navigation/UI/cursor, blocks H, accepts serial and hardware 6/7",
+    "Existing navigation and ASCII page preserved; no horse engine left running"
+  ],
+  "horsePixelChanges": 0,
+  "trailPixels": 80030,
+  "fidelity": {
+    "exact": 151,
+    "bad": 0
+  },
+  "first": {
+    "state": "STRETCH",
+    "count": 1,
+    "length": 95.39999999999999,
+    "target": 95.39999999999999,
+    "density": 0.294912,
+    "ready": true,
+    "lines": 76,
+    "drawMs": 0,
+    "sampleX": 1361,
+    "sampledRows": 403,
+    "rect": {
+      "x": -100,
+      "y": 269.80219780219784,
+      "w": 1440,
+      "h": 810.1978021978022,
+      "scale": 1.054945054945055
+    },
+    "matte": {
+      "removed": 533356,
+      "total": 1048320
+    },
+    "width": 1365,
+    "height": 768
+  },
+  "full": {
+    "state": "STRETCH",
+    "count": 6,
+    "length": 530,
+    "target": 530,
+    "density": 0.72,
+    "ready": true,
+    "lines": 151,
+    "drawMs": 0.09999999403953552,
+    "sampleX": 1361,
+    "sampledRows": 403,
+    "rect": {
+      "x": -100,
+      "y": 269.80219780219784,
+      "w": 1440,
+      "h": 810.1978021978022,
+      "scale": 1.054945054945055
+    },
+    "matte": {
+      "removed": 533356,
+      "total": 1048320
+    },
+    "width": 1365,
+    "height": 768
+  },
+  "external": [],
+  "errors": [],
+  "physicalHardwareTested": false
+}

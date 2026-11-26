@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-16T21:35:54.278Z",
+  "browser": "157.0.8103.79",
+  "platform": "darwin",
+  "physicalWebcamTested": false,
+  "results": [
+    {
+      "name": "existing Chapter 1-1 replaced in place, three tabs only, original full-length video loaded",
+      "passed": true
+    },
+    {
+      "name": "A-mode reconstruction matches original across four scenes, including full-frame dark areas",
+      "passed": true,
+      "frames": [
+        {
+          "time": 0.1,
+          "mae": 0.0000020897633744855966,
+          "max": 1,
+          "overTwo": 0
+        },
+        {
+          "time": 10,
+          "mae": 0.000004983281893004115,
+          "max": 1,
+          "overTwo": 0
+        },
+        {
+          "time": 35,
+          "mae": 0.0000024112654320987654,
+          "max": 1,
+          "overTwo": 0
+        },
+        {
+          "time": 69,
+          "mae": 0.00000257201646090535,
+          "max": 1,
+          "overTwo": 0
+        }
+      ]
+    },
+    {
+      "name": "real mouse drag scatters nearby independent glyphs; remote rows stay fixed; exact idle restoration",
+      "passed": true,
+      "active": 966,
+      "maxDisplacement": 340.0000056644245
+    },
+    {
+      "name": "source frames keep updating on displaced characters during playback",
+      "passed": true
+    },
+    {
+      "name": "A/B modes, original comparison and grid calibration are available",
+      "passed": true
+    },
+    {
+      "name": "automatic settings persistence and JSON import restore geometry",
+      "passed": true
+    },
+    {
+      "name": "retired Arduino mappings and shared serial events do not control ASCII SWIPE",
+      "passed": true
+    },
+    {
+      "name": "camera permission denial reports error while original video keeps playing",
+      "passed": true
+    },
+    {
+      "name": "exhibition hides interface, calibration guides, cursor and scrolling; mouse simulation disabled",
+      "passed": true
+    },
+    {
+      "name": "end-to-start source loop keeps a valid video texture and stable grid",
+      "passed": true,
+      "loops": 1,
+      "sampledPixel": [
+        40,
+        67,
+        68,
+        255
+      ]
+    },
+    {
+      "name": "GPU context restoration rebuilds instances and video texture without losing original fidelity",
+      "passed": true
+    },
+    {
+      "name": "video replacement persists locally and regenerates the grid for the new source dimensions",
+      "passed": true
+    },
+    {
+      "name": "responsive development editor and original-video restore",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "external": []
+}

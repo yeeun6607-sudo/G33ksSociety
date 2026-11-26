@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-16T19:35:33.084Z",
+  "browser": "157.0.8103.78",
+  "platform": "darwin",
+  "results": [
+    {
+      "name": "idle is pixel-stable and admin bar selects chapter 1-2",
+      "passed": true
+    },
+    {
+      "name": "exhibition is exactly 1920×1080 with UI and cursor hidden",
+      "passed": true
+    },
+    {
+      "name": "local face shape deforms while hair and distant backdrop stay identical",
+      "passed": true,
+      "face": {
+        "mean": 13.583870320855615,
+        "changed": 0.4798016934046346
+      },
+      "hair": {
+        "mean": 0,
+        "changed": 0
+      },
+      "background": {
+        "mean": 0,
+        "changed": 0
+      },
+      "geometry": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "folds": 0,
+        "variant": "original"
+      }
+    },
+    {
+      "name": "END returns through RELEASE to pixel-identical original",
+      "passed": true
+    },
+    {
+      "name": "mask controls persist across reload",
+      "passed": true
+    },
+    {
+      "name": "event-count fallback accumulates taps and auto-releases without END",
+      "passed": true
+    },
+    {
+      "name": "opt-in peak source cut uses laugh and restores neutral",
+      "passed": true
+    },
+    {
+      "name": "replacement image persists in IndexedDB after reload",
+      "passed": true
+    },
+    {
+      "name": "WebGL context restoration recreates mesh and image textures",
+      "passed": true
+    },
+    {
+      "name": "mobile controls have no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "115200, chunked START/END, HID dedup and relay to chapter 01",
+      "passed": true
+    },
+    {
+      "name": "chapter 01 receiver relays chapter 02 without changing its own artwork",
+      "passed": true
+    },
+    {
+      "name": "no uncaught errors or external runtime requests",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "physicalHardwareTested": false,
+  "windowsTested": false
+}

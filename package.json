@@ -1,0 +1,34 @@
+{
+  "name": "reading-overwritten",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "exhibit": "node scripts/serve.mjs",
+    "test": "node --test tests/ascii.test.mjs tests/boy.test.mjs tests/boy-compare.test.mjs tests/horse.test.mjs",
+    "test:browser": "node tests/ascii.browser.mjs",
+    "test:boy": "node tests/boy.browser.mjs",
+    "test:boy-compare": "node tests/boy-compare.browser.mjs",
+    "test:boy-datamosh": "node tests/boy-datamosh.browser.mjs",
+    "test:horse": "node tests/horse.browser.mjs",
+    "test:horse-integration": "node tests/horse-integration.browser.mjs",
+    "test:ascii-camera": "node tests/ascii-camera.browser.mjs",
+    "check:ascii-assets": "node scripts/check-ascii-assets.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "playwright": "^1.56.1",
+    "sharp": "^0.35.5",
+    "vite": "^7.2.2"
+  }
+}

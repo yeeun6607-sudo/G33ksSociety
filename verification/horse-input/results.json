@@ -1,0 +1,14 @@
+{
+  "macDevelopment": true,
+  "fullscreenKeys": true,
+  "repeatIgnored": true,
+  "numericIgnored": true,
+  "windowsDefaultOff": true,
+  "coalesce": {
+    "once": 1,
+    "twice": 2,
+    "state": "RELEASE",
+    "suppressed": 1
+  },
+  "errors": []
+}

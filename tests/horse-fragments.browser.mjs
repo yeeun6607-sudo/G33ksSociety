@@ -1,0 +1,9 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const b=await chromium.launch({channel:'chrome',headless:true});const p=await b.newPage({viewport:{width:1920,height:1080}});const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:5173/?work=horse');await p.waitForFunction(()=>window.__HORSE__?.snapshot().ready);
+const shot=async name=>{const d=await p.locator('.horse-stage canvas').evaluate(c=>c.toDataURL().split(',')[1]);await fs.writeFile(`verification/horse-fragments/${name}.png`,Buffer.from(d,'base64'));return d;};
+const original=await shot('original');const states=[];
+for(let i=1;i<=5;i++){await p.getByRole('button',{name:/TEST HIT/}).click();await p.waitForTimeout(450);states.push(await p.evaluate(()=>{const r=window.__HORSE__.renderer;return {...r.snapshot(),anchors:r.tiles.filter(t=>t.anchor).every(t=>Math.abs(t.current.x+t.w/2-1920)<.01&&t.current.a===0),ids:r.tiles.map(t=>`${t.sx},${t.sy}`)};}));await shot(`state-${i}`);}
+assert.equal(new Set(states.slice(0,4).map(s=>s.state)).size,4);assert.equal(states[0].state,states[4].state);assert.ok(states.every(s=>s.anchors));assert.deepEqual(states[0].ids,states[4].ids);
+await p.getByRole('button',{name:/TEST IDLE/}).click();await p.waitForTimeout(2700);assert.equal(await shot('restored'),original);
+await p.evaluate(()=>{const r=window.__HORSE__.renderer;r.hit();r.hit();r.hit();});await p.waitForTimeout(500);assert.equal((await p.evaluate(()=>window.__HORSE__.snapshot())).transition,false);
+assert.deepEqual(errors,[]);await fs.writeFile('verification/horse-fragments/results.json',JSON.stringify({states,errors},null,2));await b.close();console.log('4 layouts, cycle, anchored edge, identical tile identities, exact restore: PASS');

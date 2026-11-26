@@ -1,0 +1,11 @@
+{
+  "default": 0,
+  "persisted": 1.2,
+  "webcamStartArgs": [
+    0,
+    1.2
+  ],
+  "duckRecovery": true,
+  "bgmPositionUnchanged": true,
+  "errors": []
+}

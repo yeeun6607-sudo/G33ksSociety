@@ -1,0 +1,21 @@
+{
+  "restart": {
+    "replaced": true,
+    "starts": 5,
+    "offset": 0
+  },
+  "dup": {
+    "audio": 0,
+    "hits": 2,
+    "suppressed": 2
+  },
+  "fadeGainAt300ms": 0.4667013883590698,
+  "status": {
+    "starts": 6,
+    "suppressed": 2,
+    "voices": 1,
+    "state": "running",
+    "hits": 7
+  },
+  "errors": []
+}

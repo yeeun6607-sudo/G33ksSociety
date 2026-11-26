@@ -1,0 +1,2 @@
+import React from 'react';
+export default function AdminBar({active}){return <nav className="admin-bar studio-ui" aria-label="관리자 작품 이동"><span>G33KS SOCIETY® <b>ADMIN</b></span><div><a aria-current={active==='archive'?'page':undefined} href="?work=archive">1-1 <span>ASCII SWIPE</span></a><a aria-current={active==='boy-compare'?'page':undefined} href="?work=boy-compare">1-2 <span>BOY · SENSOR MORPH</span></a><a aria-current={active==='horse'?'page':undefined} href="?work=horse">1-3 <span>AWAKEN THE HORSE</span></a></div><small>LOCAL EXHIBITION CONTROL</small></nav>;}

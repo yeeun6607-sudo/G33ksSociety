@@ -1,0 +1,25 @@
+{
+  "particles": 7020,
+  "active": 0,
+  "maxDisplacement": 0,
+  "state": "IDLE",
+  "ready": true,
+  "fps": 34,
+  "cpuMs": 0.038994058351358496,
+  "gpuMs": 0,
+  "mediaTime": 10,
+  "duration": 70.058667,
+  "paused": true,
+  "videoFrames": 1,
+  "loops": 0,
+  "grid": {
+    "columns": 156,
+    "rows": 45
+  },
+  "contextLost": false,
+  "width": 1920,
+  "height": 1080,
+  "meanError": 0.0000037374614197530865,
+  "maxError": 1,
+  "channelsOverTwo": 0
+}

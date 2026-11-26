@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "baudRate": 115200,
+  "splitPackets": true,
+  "chapterIsolation": true,
+  "videoContinues": true,
+  "physicalHardwareTested": false
+}

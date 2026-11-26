@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "results": [
+    "1-2 neutral pixels identical; 4/5 touch behavior retained",
+    "1-3 original video and 6/7 capture/reset retained; no ASCII renderer or webcam attached",
+    "shared navigation opens one work at a time, existing URLs retained"
+  ]
+}

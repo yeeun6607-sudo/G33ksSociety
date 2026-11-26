@@ -1,0 +1,24 @@
+G33ks Society - Direct Serial Edition
+
+1. Install Chrome, Naver Whale and Edge.
+2. Extract the entire ZIP into a NEW folder.
+3. Double-click START-CHAPTER1.cmd.
+4. Move Chrome to monitor 1 and click Start Exhibition to enable 1-1 audio and fullscreen. Allow webcam access.
+5. Whale: sensor tab -> device connect -> select BOY COM port.
+6. Edge: sensor/sound tab -> device connect -> select HORSE COM port.
+7. Confirm events, enable audio, then start exhibition mode.
+8. Move artwork windows to monitors. Press E or Esc to return to settings.
+
+Node.js for Windows x64 is included. No GitHub or npm installation is required.
+All source media and local hand tracking resources are included.
+Keep the Node server window open. Do not open dist/index.html directly.
+No keyboard-number sensor input or BroadcastChannel sensor relay is used in 1-2/1-3.
+Close Arduino IDE Serial Monitor before connecting COM ports.
+Use each work's own connection button, NOT the old central admin page.
+See docs/DIRECT-SERIAL.md for Korean instructions and verification limits.
+
+Daily operation: docs/DAILY-OPERATION.md
+Morning: START-CHAPTER1.cmd
+Evening: close artwork windows, then STOP-CHAPTER1.cmd
+Recovery: close artwork windows, then RESTART-CHAPTER1.cmd
+Startup error logs: windows-logs/start-*.txt

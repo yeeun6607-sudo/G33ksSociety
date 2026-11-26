@@ -1,0 +1,46 @@
+[
+  {
+    "drop": false,
+    "assist": false,
+    "matched": 20,
+    "extras": 0,
+    "wrong": 0,
+    "detectedFrames": 240,
+    "patchFrames": 0,
+    "assistMsPerFrame": 0.0012500000186264515,
+    "starts": 20
+  },
+  {
+    "drop": false,
+    "assist": true,
+    "matched": 20,
+    "extras": 0,
+    "wrong": 0,
+    "detectedFrames": 240,
+    "patchFrames": 0,
+    "assistMsPerFrame": 0.9533333332898716,
+    "starts": 20
+  },
+  {
+    "drop": true,
+    "assist": false,
+    "matched": 0,
+    "extras": 0,
+    "wrong": 0,
+    "detectedFrames": 160,
+    "patchFrames": 0,
+    "assistMsPerFrame": 0.0025000000062088174,
+    "starts": 0
+  },
+  {
+    "drop": true,
+    "assist": true,
+    "matched": 20,
+    "extras": 0,
+    "wrong": 0,
+    "detectedFrames": 160,
+    "patchFrames": 80,
+    "assistMsPerFrame": 1.0141666668467224,
+    "starts": 20
+  }
+]

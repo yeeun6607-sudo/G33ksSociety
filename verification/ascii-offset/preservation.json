@@ -1,0 +1,8 @@
+{
+  "changed": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/config.js",
+    "src/ascii/audio.js"
+  ],
+  "visual_tracking_physics_other_chapters_and_media_unchanged": true
+}

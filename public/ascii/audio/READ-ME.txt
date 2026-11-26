@@ -1,0 +1,18 @@
+G33ks Society — Chapter 1-1 audio
+
+The Windows exhibition-audio.json contains the Mac exhibition mix:
+BGM 1: VALUE DIALOGUES AURA B_23s
+BGM 2: ZACH YAM CRYSTAL GRAINS
+Swipe: ZACH YAM CRYSTAL STAIRCASE
+The bundle contains the recordings, volumes, swipe offset and ducking settings.
+bgm.wav and chimes.wav remain available as the original application defaults.
+
+To include uploaded sounds in a Windows ZIP:
+1. In Chapter 1-1 Sound tab, upload sounds and adjust settings.
+2. Click "전시 오디오 패키지 내보내기" to download exhibition-audio.json.
+3. Copy exhibition-audio.json into the Mac project: public/ascii/audio/.
+4. Double-click MAKE-WINDOWS-ZIP.command in the project folder.
+The package embeds all registered audio files and the sound settings.
+A fresh Windows browser loads it locally. Existing browser uploads/settings have priority.
+For an existing Windows browser, use "오디오 패키지 불러오기" in the Sound tab
+and select that same JSON file to apply its sounds and settings explicitly.

@@ -1,0 +1,19 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const b=await chromium.launch({channel:'chrome',headless:true});const p=await b.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:5173/?work=archive');await p.waitForFunction(()=>window.__ASCII__?.audio.buffers.swipe&&window.__ASCII__?.renderer.ready);
+assert.equal(await p.evaluate(()=>!!window.__ASCII__.audio.buffers.bgm2),false);assert.equal(await p.evaluate(()=>window.__ASCII__.getConfig().audio.bgm2Volume),.15);
+await p.getByRole('button',{name:'소리',exact:true}).click();
+// Existing WAV serves as a test-only fixture; no second music is added to the project.
+await p.locator('input[type=file][accept*="audio/mpeg"]').nth(1).setInputFiles('public/ascii/audio/bgm.wav');await p.waitForFunction(()=>!!window.__ASCII__.audio.buffers.bgm2);await p.waitForTimeout(200);
+await p.getByRole('spinbutton',{name:'Audio Start Offset 값',exact:true}).fill('.75');await p.getByRole('button',{name:'오디오 활성화 / BGM 시작',exact:true}).click();
+const snap=()=>p.evaluate(()=>window.__ASCII__.audio.snapshot());assert.equal((await snap()).bgmStarts,1);assert.equal((await snap()).bgm2Starts,1);
+await p.evaluate(()=>{window.savedSources=[window.__ASCII__.audio.bgm,window.__ASCII__.audio.bgm2];});
+await p.getByRole('button',{name:'TEST SWIPE →',exact:true}).click();await p.waitForTimeout(350);let s=await snap();assert.ok(Math.abs(s.bgmGain-.28)<.005);assert.ok(Math.abs(s.bgm2Gain-.12)<.005);assert.equal(s.startOffset,.75);
+for(let i=0;i<10;i++){await p.getByRole('button',{name:i%2?'TEST SWIPE →':'TEST SWIPE ←',exact:true}).click();await p.waitForTimeout(40);}assert.equal((await snap()).swipeStarts,1);
+await p.getByRole('checkbox',{name:'전체 음소거 (재생 위치 유지)'}).check();await p.waitForTimeout(200);assert.ok(await p.evaluate(()=>window.__ASCII__.audio.master.gain.value<.01));assert.equal(await p.evaluate(()=>window.savedSources[0]===window.__ASCII__.audio.bgm&&window.savedSources[1]===window.__ASCII__.audio.bgm2),true);await p.getByRole('checkbox',{name:'전체 음소거 (재생 위치 유지)'}).uncheck();
+await p.waitForTimeout(5000);s=await snap();assert.ok(Math.abs(s.bgmGain-.35)<.005);assert.ok(Math.abs(s.bgm2Gain-.15)<.005);assert.equal(s.bgmStarts,1);assert.equal(s.bgm2Starts,1);
+await p.getByRole('button',{name:'TEST BGM 1',exact:true}).click();await p.getByRole('button',{name:'TEST BGM 2',exact:true}).click();assert.equal((await snap()).bgm2Starts,1);
+const download=p.waitForEvent('download');await p.getByRole('button',{name:'전시 오디오 패키지 내보내기 ↓'}).click();const file=await download;await file.saveAs('verification/ascii-two-bgm/exhibition-audio.json');
+await p.reload();await p.waitForFunction(()=>!!window.__ASCII__?.audio.buffers.bgm2);assert.equal(await p.evaluate(()=>window.__ASCII__.getConfig().audio.startOffset),.75);
+// Fresh Windows-like browser context consuming the transferable local package.
+const packaged=await b.newPage();await packaged.route('**/ascii/audio/exhibition-audio.json',route=>route.fulfill({path:'verification/ascii-two-bgm/exhibition-audio.json',contentType:'application/json'}));await packaged.goto('http://127.0.0.1:5173/?work=archive');await packaged.waitForFunction(()=>window.__ASCII__?.audio.buffers.swipe&&window.__ASCII__?.audio.buffers.bgm2);assert.equal(await packaged.evaluate(()=>window.__ASCII__.getConfig().audio.startOffset),.75);await packaged.getByRole('button',{name:'전시 시작 ↗'}).click();await packaged.waitForTimeout(100);assert.equal(await packaged.evaluate(()=>window.__ASCII__.audio.bgm2Starts),1);
+assert.deepEqual(errors,[]);await fs.writeFile('verification/ascii-two-bgm/results.json',JSON.stringify({defaultBgm2Empty:true,fixtureOnly:true,restored:s,portablePackage:true,errors},null,2));await b.close();console.log('Dual loops, independent gains, 20% duck/recovery, swipe continuity, mute, persistence, portable local package: PASS');

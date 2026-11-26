@@ -1,0 +1,12 @@
+{
+  "checkedExistingFiles": 57,
+  "changed": [
+    "src/boy/BoyApp.jsx",
+    "src/boy/storage.js",
+    "src/boy/compare/renderer.js",
+    "src/boy/compare/shaders.js"
+  ],
+  "allOtherFilesUnchanged": true,
+  "originalAssetsKept": true,
+  "newPngsByteIdentical": true
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "results": [
+    "BOY default pixels match prior baseline",
+    "Separate browser contexts receive 02 and 03 directly at 115200; split lines and chapter filtering pass",
+    "Numeric HID and sensor BroadcastChannel ignored; repeated connect does not open duplicate reader",
+    "END restores boy; IDLE contracts horse trails",
+    "Disconnect starts safe IDLE; permitted port reconnect resumes input",
+    "Manual disconnect and cancelled permission selection recover",
+    "Development tests retained; exhibition hides device UI; Escape restores connection access"
+  ],
+  "errors": [],
+  "external": [],
+  "WindowsCOM": "NOT TESTED",
+  "Whale": "NOT TESTED",
+  "Edge": "NOT TESTED"
+}

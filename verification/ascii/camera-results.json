@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "browser": "157.0.8103.79",
+  "platform": "darwin",
+  "physicalWebcamTested": false,
+  "input": "Chromium fake webcam device with a translated real hand photograph; actual getUserMedia and MediaPipe CPU worker",
+  "tracked": {
+    "render": {
+      "particles": 7020,
+      "active": 842,
+      "maxDisplacement": 14.836076074277095,
+      "state": "SWIPE",
+      "ready": true,
+      "fps": 60,
+      "cpuMs": 0.11420955104113768,
+      "gpuMs": 0.417874,
+      "mediaTime": 2.416667,
+      "duration": 70.058667,
+      "paused": false,
+      "videoFrames": 59,
+      "loops": 0,
+      "grid": {
+        "columns": 156,
+        "rows": 45
+      },
+      "contextLost": false,
+      "width": 1920,
+      "height": 1080
+    },
+    "camera": {
+      "state": "TRACKING",
+      "connected": true,
+      "hands": 2,
+      "error": "",
+      "captureWidth": 640,
+      "captureHeight": 480,
+      "requestedFps": 20,
+      "label": "/var/folders/dl/xm8gb8lx2tj5xvfwqjdy4d1r0000gn/T/ascii-hand-camera.y4m",
+      "cameraFps": 20,
+      "inferenceFps": 20,
+      "trackingFps": 20,
+      "detectionRate": 100,
+      "retention": 100,
+      "losses": 0,
+      "patchStarts": 0,
+      "landmarkStarts": 6,
+      "missingFrames": 0,
+      "averageInferenceMs": 43.25714285778148,
+      "assistMs": 1.3000000044703484,
+      "resultAgeMs": 52.59999999552974,
+      "inferenceMs": 41,
+      "score": 0.9569254517555237,
+      "speed": 128.13938836343485,
+      "x": 1557.803226066449,
+      "y": 454.79991519429365,
+      "dx": -1.0843980994345657,
+      "dy": 6.327534994992959,
+      "distance": 1043.0379353858311,
+      "gesture": {
+        "reason": "인식한 스와이프 추적 중",
+        "direction": "RIGHT",
+        "travel": 6.419783357008074,
+        "speed": 128.13938836343485,
+        "cooldownLeft": 0,
+        "onset": false,
+        "accepted": 6,
+        "recovered": false
+      }
+    },
+    "hands": 2
+  },
+  "afterDisconnect": {
+    "t": 4.679367,
+    "paused": false,
+    "camera": "ERROR"
+  },
+  "external": [],
+  "missing": [],
+  "errors": []
+}

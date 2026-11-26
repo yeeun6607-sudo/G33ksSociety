@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-17",
+  "platform": "darwin",
+  "browser": "157.0.8103.78",
+  "base": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "name": "initial layout and 100+ decoded sources",
+      "passed": true,
+      "tiles": 220,
+      "images": 172
+    },
+    {
+      "name": "independent idle motion changes rendered pixels",
+      "passed": true
+    },
+    {
+      "name": "single RIGHT continues growing",
+      "passed": true,
+      "first": 246,
+      "later": 267
+    },
+    {
+      "name": "LEFT stops growth, spreads local damage, preserves IDs",
+      "passed": true,
+      "tiles": 267,
+      "damage": 0.18091355404948034
+    },
+    {
+      "name": "damaged archive retained when new clean tiles arrive",
+      "passed": true
+    },
+    {
+      "name": "sensor IDLE neither resets nor restarts timeout",
+      "passed": true
+    },
+    {
+      "name": "exhibition hides all UI, fills 1920×1080, retains canvas state",
+      "passed": true
+    },
+    {
+      "name": "geometry editing, JSON export, localStorage reload",
+      "passed": true
+    },
+    {
+      "name": "JSON import applies valid files and rejects malformed input safely",
+      "passed": true
+    },
+    {
+      "name": "canvas drag edits actual layout data",
+      "passed": true
+    },
+    {
+      "name": "700 tile cap remains stable in Chrome",
+      "passed": true,
+      "tiles": 700,
+      "fps": "30 FPS"
+    },
+    {
+      "name": "configured automatic return completes without reload",
+      "passed": true
+    },
+    {
+      "name": "120 image upload, optimized IndexedDB storage and reload",
+      "passed": true,
+      "images": 292
+    },
+    {
+      "name": "typing in editor does not trigger sensor actions",
+      "passed": true
+    },
+    {
+      "name": "production page runs with all external network requests blocked and no browser errors",
+      "passed": true
+    },
+    {
+      "name": "115200 Serial stream parsing, HID duplicate suppression and BroadcastChannel fan-out",
+      "passed": true
+    },
+    {
+      "name": "serial IDLE preserves state; disconnect releases stream and port",
+      "passed": true
+    },
+    {
+      "name": "serial chooser cancellation reports a recoverable state",
+      "passed": true
+    },
+    {
+      "name": "USB stream failure releases the port and enables reconnect",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "physicalHardwareTested": false,
+  "windowsTested": false
+}

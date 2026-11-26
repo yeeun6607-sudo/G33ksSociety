@@ -1,0 +1,15 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--disable-background-timer-throttling']});const p=await b.newPage({viewport:{width:1920,height:1080}});const errors=[];p.on('pageerror',e=>errors.push(e.message));
+await p.goto('http://127.0.0.1:5173/?work=horse');await p.waitForFunction(()=>window.__HORSE__?.snapshot().actionReady);
+const snap=()=>p.evaluate(()=>window.__HORSE__.snapshot());
+const shot=async name=>{const s=await p.locator('.horse-stage canvas').evaluate(c=>c.toDataURL().split(',')[1]);await fs.writeFile(`verification/horse-temporal/${name}.png`,Buffer.from(s,'base64'));};
+await shot('idle');await p.getByRole('button',{name:/TEST HIT/}).click();await p.waitForTimeout(100);await shot('impact');
+await p.waitForTimeout(2100);const before=await snap();assert.ok(before.actionTime>1);assert.ok(new Set(before.captureTimes).size>2);
+await p.getByRole('button',{name:/TEST HIT/}).click();const after=await snap();assert.ok(after.actionTime>=before.actionTime-.1,'additional hit must not seek');
+await p.waitForTimeout(2000);await shot('moving');
+await p.waitForTimeout(4500);await shot('rearing');const active=await snap();assert.ok(active.echoes<=16);
+await p.getByRole('button',{name:/TEST IDLE/}).click();await p.waitForTimeout(700);await shot('release');await p.waitForTimeout(2200);assert.equal((await snap()).state,'IDLE');await shot('restored');
+await p.getByRole('button',{name:/TEST HIT/}).click();await p.waitForTimeout(300);assert.equal((await snap()).count,1);
+await p.getByRole('button',{name:/TEST IDLE/}).click();await p.waitForTimeout(300);const interrupted=await snap();await p.getByRole('button',{name:/TEST HIT/}).click();assert.ok((await snap()).actionTime>=interrupted.actionTime-.1);assert.equal((await snap()).state,'AWAKEN');
+await p.evaluate(()=>window.__HORSE__.renderer.clear());assert.equal((await snap()).echoes,0);assert.deepEqual(errors,[]);
+await fs.writeFile('verification/horse-temporal/results.json',JSON.stringify({before,after,active,errors},null,2));await b.close();console.log('Temporal video tests passed');

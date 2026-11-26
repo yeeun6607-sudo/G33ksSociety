@@ -1,0 +1,10 @@
+{
+  "changedExistingFiles": [
+    "src/boy/BoyApp.jsx",
+    "src/exhibition/bridge.js",
+    "src/horse/HorseApp.jsx"
+  ],
+  "checkedFiles": 56,
+  "allAsciiFilesUnchanged": true,
+  "allRenderersMediaAndStylesUnchanged": true
+}

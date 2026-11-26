@@ -1,0 +1,3 @@
+1_1_G33ks.mp4: original final ASCII video supplied by the project owner.
+Copied without re-encoding. 1920x1080, 70.058667 seconds.
+MediaPipe runtime and hand model credits: mediapipe/NOTICE.txt and mediapipe/LICENSE.

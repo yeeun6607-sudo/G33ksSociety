@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "browser": "157.0.8103.79",
+  "platform": "darwin",
+  "physicalWebcamTested": false,
+  "input": "Chromium fake webcam device with a translated real hand photograph; actual getUserMedia and MediaPipe CPU worker",
+  "tracked": {
+    "render": {
+      "particles": 7020,
+      "active": 830,
+      "maxDisplacement": 17.30167769489609,
+      "state": "SWIPE",
+      "ready": true,
+      "fps": 60,
+      "cpuMs": 0.14918764416277447,
+      "gpuMs": 2.385708,
+      "mediaTime": 2.375,
+      "duration": 70.058667,
+      "paused": false,
+      "videoFrames": 58,
+      "loops": 0,
+      "grid": {
+        "columns": 156,
+        "rows": 45
+      },
+      "contextLost": false,
+      "width": 1920,
+      "height": 1080
+    },
+    "camera": {
+      "state": "TRACKING",
+      "connected": true,
+      "hands": 2,
+      "error": "",
+      "label": "/var/folders/dl/xm8gb8lx2tj5xvfwqjdy4d1r0000gn/T/ascii-hand-camera.y4m",
+      "inferenceMs": 41.80000000074506,
+      "score": 0.9448229074478149,
+      "speed": 119.21197857075836,
+      "x": 1558.9150487845773,
+      "y": 447.69600150033625,
+      "dx": -0.7888914552936512,
+      "dy": 5.402615329222499,
+      "distance": 1028.6075859082027,
+      "gesture": {
+        "reason": "인식한 스와이프 추적 중",
+        "direction": "RIGHT",
+        "travel": 5.4599086186295525,
+        "speed": 119.21197857075836,
+        "cooldownLeft": 0,
+        "onset": false,
+        "accepted": 6,
+        "recovered": false
+      },
+      "trackingFps": 22
+    },
+    "hands": 2
+  },
+  "afterDisconnect": {
+    "t": 4.589995,
+    "paused": false,
+    "camera": "ERROR"
+  },
+  "external": [],
+  "missing": [],
+  "errors": []
+}

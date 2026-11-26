@@ -1,0 +1,57 @@
+
+> reading-overwritten@1.0.0 test
+> node --test tests/model.test.mjs tests/flow.test.mjs tests/boy.test.mjs tests/boy-compare.test.mjs
+
+✔ comparison smile progresses continuously; torso starts only after sustained touch (5.702ms)
+✔ both expression and body release continuously and restore exact neutral (7.445125ms)
+✔ short repeated touches can grow expression without prematurely deforming torso (3.531417ms)
+✔ landmark morph covers the whole image and has no flipped default correspondences (56.972709ms)
+✔ comparison settings are bounded and original behavior remains independent (3.419208ms)
+✔ legacy saved B settings gain the slower nine-second expression without resetting alignment (2.533917ms)
+✔ portrait feedback spans both transition directions; migration preserves custom timing (0.484ms)
+✔ rear skull loads are local, elastic and restore exactly (3.055875ms)
+✔ stronger rear style migrates old defaults and preserves custom edits (0.409ms)
+✔ rear feedback covers source packet replacement without endpoint damage (0.164125ms)
+✔ legacy color-corruption values cannot reintroduce synthetic hues (0.15625ms)
+✔ legacy settings gain local rear spill and imported range stays bounded (0.182458ms)
+✔ boy protocol accepts only documented chapter 02 signals (1.081125ms)
+✔ hold builds, duplicate START is idempotent, END restores exact rest (6.381917ms)
+✔ spring release remains continuous and does not snap back on END (0.898584ms)
+✔ event fallback accumulates taps and returns without END (2.338ms)
+✔ lost END watchdog and long simulation remain bounded (20.844625ms)
+✔ optional peak uses one source and restores neutral (3.654458ms)
+✔ settings clamp unsafe and malformed values (0.438416ms)
+✔ 30 and 60 FPS spring integration track the same motion (1.667167ms)
+flow metrics {"near":0.7521953252197883,"far":-0.0009474898246458667,"meanSpacingChange":0.12294109734928506,"meanPath":204.27571447312985,"maxDisplacement":33.86872916898095}
+✔ noise is continuous across cell boundaries; curl has negligible divergence (0.894458ms)
+✔ actual integrated neighbors align while distant groups form different currents (450.451458ms)
+✔ integration is stable across 30 and 60 FPS (426.409208ms)
+✔ flow follows actual positions, remains bounded, and survives RIGHT/LEFT without reset (845.358083ms)
+✔ direction and spatial scale change the shared field; no short periodic reset (0.192708ms)
+✔ pixel motion holds between ticks and only moves on whole grid cells (0.788417ms)
+✔ pixel assembly reveals contiguous, bounded rows without fading or holes at completion (0.996375ms)
+✔ idle scan crosses once, holds the pixelized result, then repeats from clear (10.397167ms)
+✔ gesture freezes passed pixels and excludes newly grown tiles (6.03425ms)
+✔ scan can be disabled and old layout JSON gains safe defaults (4.489375ms)
+✔ initial scene is deterministic and has 220 independent tiles (8.203959ms)
+✔ one RIGHT starts sustained, adjacent growth and keeps the original tiles (3.640875ms)
+✔ frontier cells share an edge with an existing cell or tile (7.455792ms)
+✔ LEFT stops growth and progressively damages only parts of the archive (5.692125ms)
+✔ LEFT to RIGHT preserves all previous damage and introduces sharp tiles (4.335792ms)
+✔ growth cap bounds long-running density; every 80 additions includes a larger block (6.957208ms)
+✔ damage stays bounded during a simulated 30-minute run, with sharp anchors (200.2785ms)
+✔ IDLE does not reset or restart the last-gesture timer (7.755208ms)
+✔ disabled timeout preserves state; new gesture cancels a gradual return (25.166333ms)
+✔ inactivity accounts for background wall time without a giant simulation step (6.280042ms)
+✔ sensor parser handles partial CRLF lines and rejects other chapters and debug lines (0.342584ms)
+✔ keyboard mapping handles physical digit keys and ignores repeats/modifiers (0.28675ms)
+✔ untrusted layout imports are bounded and cannot introduce executable properties (0.302583ms)
+✔ live dynamics edits preserve scene; structural edits restore a coherent initial layout (6.203417ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1830.008459

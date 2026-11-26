@@ -1,0 +1,13 @@
+MediaPipe Tasks Vision 1.2.3, Google / MediaPipe Authors. Apache-2.0.
+Locally vendored runtime from:
+https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.2.3.tgz
+Contains unmodified vision_bundle.js, vision_wasm_internal.js/.wasm.
+License: LICENSE in this directory.
+
+Hand Landmarker (float16, version 1) model:
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+Official documentation:
+https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Web
+
+All inference occurs locally in a Worker; no camera frames leave the computer.
+No CDN or model download is needed during exhibition operation.

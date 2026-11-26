@@ -1,0 +1,10 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const browser=await chromium.launch({channel:'chrome',headless:true});const p=await browser.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
+await p.goto('http://127.0.0.1:5173/?work=horse');await p.waitForFunction(()=>window.__HORSE__?.audio.buffers.neigh&&window.__HORSE__.snapshot().ready);
+const status=()=>p.evaluate(()=>{const a=window.__HORSE__.audio;return {starts:a.starts,suppressed:a.suppressed,voices:a.sources.size,state:a.ctx.state,hits:window.__HORSE__.snapshot().count};});
+for(let i=0;i<4;i++){await p.getByRole('button',{name:/TEST HIT/}).click();await p.waitForTimeout(250);const s=await status();assert.equal(s.starts,i+1);assert.equal(s.voices,1);}
+const restart=await p.evaluate(()=>{const a=window.__HORSE__.audio,r=window.__HORSE__.renderer;const voice=a.sources.get('neigh');r.hit();return {replaced:voice!==a.sources.get('neigh'),starts:a.starts,offset:a.ctx.currentTime-a.startedAt};});assert.ok(restart.replaced);assert.ok(restart.offset<.1);
+const dup=await p.evaluate(()=>{const a=window.__HORSE__.audio,r=window.__HORSE__.renderer;const starts=a.starts,hits=r.count;r.hit();r.hit();return {audio:a.starts-starts,hits:r.count-hits,suppressed:a.suppressed};});assert.equal(dup.audio,0);assert.equal(dup.hits,2);
+await p.getByRole('button',{name:/TEST IDLE/}).click();await p.waitForTimeout(300);const gain=await p.evaluate(()=>window.__HORSE__.audio.sources.get('neigh')?.level.gain.value);assert.ok(gain>0&&gain<1);await p.waitForTimeout(450);assert.equal((await status()).voices,0);
+await p.getByRole('button',{name:'센서·소리'}).click();await p.getByRole('button',{name:'TEST SOUND',exact:true}).click();assert.equal((await status()).voices,1);
+assert.deepEqual(errors,[]);await fs.writeFile('verification/horse-sound/results.json',JSON.stringify({restart,dup,fadeGainAt300ms:gain,status:await status(),errors},null,2));await browser.close();console.log('Repeated TEST HIT, restart, 200ms duplicate audio guard, preserved visual events, fade, TEST SOUND: PASS');

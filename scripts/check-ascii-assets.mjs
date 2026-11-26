@@ -1,0 +1,2 @@
+import {readFile} from 'node:fs/promises';import {createReadStream} from 'node:fs';import {createHash} from 'node:crypto';
+const manifest=JSON.parse(await readFile('public/ascii/assets.json','utf8'));for(const [file,expected]of Object.entries(manifest.sha256)){const h=createHash('sha256');for await(const chunk of createReadStream('public/ascii/'+file))h.update(chunk);if(h.digest('hex')!==expected)throw new Error(`ASCII asset integrity mismatch: ${file}`);console.log('OK',file);}console.log('All ASCII video / model / runtime assets are local and intact.');

@@ -1,0 +1,64 @@
+{
+  "crown": {
+    "mean": 1.4604526748971194,
+    "changed": 0.40689300411522633,
+    "max": 52
+  },
+  "neck": {
+    "mean": 10.01733031674208,
+    "changed": 0.7110708898944194,
+    "max": 81
+  },
+  "spillPixels": 5590,
+  "maxSpillDistance": 126,
+  "rear": {
+    "mean": 11.22189705882353,
+    "changed": 0.7778333333333334,
+    "max": 175
+  },
+  "face": {
+    "mean": 1.2721571428571428,
+    "changed": 0.41741428571428574,
+    "max": 128
+  },
+  "body": {
+    "mean": 4.009112654320988,
+    "changed": 0.7607407407407407,
+    "max": 41
+  },
+  "front": {
+    "mean": 2.734095238095238,
+    "changed": 0.5544761904761905,
+    "max": 104
+  },
+  "artificialColors": 0,
+  "releaseDiff": {
+    "mean": 7.143662121212121,
+    "changed": 0.6515318181818182,
+    "max": 191
+  },
+  "warped": {
+    "mean": 16.329170512820514,
+    "changed": 0.574598717948718,
+    "max": 216
+  },
+  "silhouettePixels": 11414,
+  "diagnostic": {
+    "vertices": 33017,
+    "indices": 195840,
+    "contextLost": false,
+    "fps": 60,
+    "mosh": 1.25,
+    "folds": 0,
+    "variant": "compare"
+  },
+  "idleAndEndUnchanged": true,
+  "releaseUsesSameEffect": true,
+  "restoredExactly": true,
+  "backgroundRGB": [
+    0,
+    0,
+    0
+  ],
+  "errors": []
+}

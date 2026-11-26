@@ -1,0 +1,12 @@
+{
+  "unchanged": 40,
+  "changed": [],
+  "horseModulesUnchanged": [
+    "src/horse/input.js",
+    "src/horse/audio.js",
+    "src/horse/storage.js",
+    "src/horse/horse.css"
+  ],
+  "sourceImageSha256": "a1b6d18b20d5edc377f6cf538fc74228e251ebc8744b029d331983c1698ef76c",
+  "sourceImageUnchanged": true
+}

@@ -1,0 +1,459 @@
+{
+  "passed": true,
+  "errors": [],
+  "external": [],
+  "samples": [
+    [
+      {
+        "heap": 9121841,
+        "state": {
+          "particles": 7020,
+          "active": 0,
+          "maxDisplacement": 0,
+          "state": "IDLE",
+          "ready": true,
+          "fps": 60,
+          "cpuMs": 0.09580649449654702,
+          "gpuMs": 0.3585,
+          "mediaTime": 10.25,
+          "duration": 70.058667,
+          "paused": false,
+          "videoFrames": 247,
+          "loops": 0,
+          "grid": {
+            "columns": 156,
+            "rows": 45
+          },
+          "contextLost": false,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      {
+        "heap": 14405163,
+        "state": {
+          "state": "IDLE",
+          "energy": 0,
+          "envelope": 0,
+          "held": false,
+          "source": "neutral",
+          "count": 1,
+          "nodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "time": 10.732899999999995,
+          "smile": 0,
+          "bodyCharge": 0,
+          "bodyEnvelope": 0,
+          "bodyNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "rearNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "variant": "compare"
+        }
+      },
+      {
+        "heap": 13789373,
+        "state": {
+          "state": "IDLE",
+          "count": 0,
+          "length": 0,
+          "target": 0,
+          "density": 0,
+          "ready": true,
+          "lines": 0,
+          "drawMs": 0,
+          "sampleX": 1915,
+          "sampledRows": 552,
+          "rect": {
+            "x": -100,
+            "y": 270,
+            "w": 1440,
+            "h": 810,
+            "scale": 0.75
+          },
+          "matte": {
+            "removed": 64987,
+            "total": 129600
+          },
+          "width": 1920,
+          "height": 1080,
+          "mediaTime": 4.125,
+          "duration": 6.041667,
+          "videoPaused": false,
+          "frameCount": 245,
+          "loopCount": 1,
+          "fps": 24,
+          "processMs": 11.900000005960464
+        }
+      }
+    ],
+    [
+      {
+        "heap": 11626885,
+        "state": {
+          "particles": 7020,
+          "active": 0,
+          "maxDisplacement": 0,
+          "state": "IDLE",
+          "ready": true,
+          "fps": 60,
+          "cpuMs": 0.08383124046113086,
+          "gpuMs": 0.465333,
+          "mediaTime": 20.25,
+          "duration": 70.058667,
+          "paused": false,
+          "videoFrames": 487,
+          "loops": 0,
+          "grid": {
+            "columns": 156,
+            "rows": 45
+          },
+          "contextLost": false,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      {
+        "heap": 10736271,
+        "state": {
+          "state": "IDLE",
+          "energy": 0,
+          "envelope": 0,
+          "held": false,
+          "source": "neutral",
+          "count": 1,
+          "nodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "time": 20.732499999999828,
+          "smile": 0,
+          "bodyCharge": 0,
+          "bodyEnvelope": 0,
+          "bodyNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "rearNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "variant": "compare"
+        }
+      },
+      {
+        "heap": 36901016,
+        "state": {
+          "state": "IDLE",
+          "count": 0,
+          "length": 0,
+          "target": 0,
+          "density": 0,
+          "ready": true,
+          "lines": 0,
+          "drawMs": 0,
+          "sampleX": 1915,
+          "sampledRows": 548,
+          "rect": {
+            "x": -100,
+            "y": 270,
+            "w": 1440,
+            "h": 810,
+            "scale": 0.75
+          },
+          "matte": {
+            "removed": 65033,
+            "total": 129600
+          },
+          "width": 1920,
+          "height": 1080,
+          "mediaTime": 1.958333,
+          "duration": 6.041667,
+          "videoPaused": false,
+          "frameCount": 483,
+          "loopCount": 3,
+          "fps": 24,
+          "processMs": 11.799999997019768
+        }
+      }
+    ],
+    [
+      {
+        "heap": 9446869,
+        "state": {
+          "particles": 7020,
+          "active": 0,
+          "maxDisplacement": 0,
+          "state": "IDLE",
+          "ready": true,
+          "fps": 60,
+          "cpuMs": 0.09842821533015657,
+          "gpuMs": 0.360624,
+          "mediaTime": 30.25,
+          "duration": 70.058667,
+          "paused": false,
+          "videoFrames": 727,
+          "loops": 0,
+          "grid": {
+            "columns": 156,
+            "rows": 45
+          },
+          "contextLost": false,
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      {
+        "heap": 7843650,
+        "state": {
+          "state": "IDLE",
+          "energy": 0,
+          "envelope": 0,
+          "held": false,
+          "source": "neutral",
+          "count": 1,
+          "nodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "time": 30.748799999999562,
+          "smile": 0,
+          "bodyCharge": 0,
+          "bodyEnvelope": 0,
+          "bodyNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "rearNodes": [
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "vx": 0,
+              "vy": 0
+            }
+          ],
+          "variant": "compare"
+        }
+      },
+      {
+        "heap": 22267768,
+        "state": {
+          "state": "IDLE",
+          "count": 0,
+          "length": 0,
+          "target": 0,
+          "density": 0,
+          "ready": true,
+          "lines": 0,
+          "drawMs": 0,
+          "sampleX": 1915,
+          "sampledRows": 512,
+          "rect": {
+            "x": -100,
+            "y": 270,
+            "w": 1440,
+            "h": 810,
+            "scale": 0.75
+          },
+          "matte": {
+            "removed": 66823,
+            "total": 129600
+          },
+          "width": 1920,
+          "height": 1080,
+          "mediaTime": 5.875,
+          "duration": 6.041667,
+          "videoPaused": false,
+          "frameCount": 721,
+          "loopCount": 4,
+          "fps": 22.505626406601774,
+          "processMs": 12.300000011920929
+        }
+      }
+    ]
+  ],
+  "soakSeconds": 30,
+  "physicalDevicesTested": false
+}

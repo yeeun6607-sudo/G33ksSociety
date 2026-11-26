@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-16T20:50:59.284Z",
+  "platform": "darwin",
+  "browser": "157.0.8103.78",
+  "physicalHardwareTested": false,
+  "results": [
+    {
+      "name": "third tab; original 1190×690 video loops in the selected full-body range",
+      "passed": true,
+      "start": 14,
+      "end": 17.2
+    },
+    {
+      "name": "HIT captures byte-identical displayed frame and media timestamp; 100ms flash; playback continues",
+      "passed": true,
+      "same": true,
+      "time": 14.35,
+      "recorded": 14.35,
+      "paused": false,
+      "flash": 0.9370000000298023
+    },
+    {
+      "name": "transparent capture backgrounds, no rectangular border, bright horse details and original colors preserved",
+      "passed": true,
+      "border": 0,
+      "bright": 9618,
+      "altered": 0,
+      "opaque": 121150,
+      "visible": 123840,
+      "transparent": 696481,
+      "pixels": 821100
+    },
+    {
+      "name": "two-second IDLE fade; new HIT cancels fade and retains records; video never stops",
+      "passed": true
+    },
+    {
+      "name": "115200 Serial with fragmented CRLF, chapter filtering, HID duplicate suppression and reconnect",
+      "passed": true
+    },
+    {
+      "name": "first-hit real neigh is decoded locally and rapid hits do not overlap voices",
+      "passed": true
+    },
+    {
+      "name": "FIFO cap disposes evicted raw/matte surfaces",
+      "passed": true,
+      "count": 4,
+      "bytes": 26275200
+    },
+    {
+      "name": "repeated source loops continue while captures remain frozen",
+      "passed": true,
+      "loops": 2,
+      "frames": 139,
+      "elapsed": 7
+    },
+    {
+      "name": "saved development settings survive reload",
+      "passed": true
+    },
+    {
+      "name": "uploaded video is persisted in IndexedDB and playable after reload",
+      "passed": true
+    },
+    {
+      "name": "exhibition hides controls/cursor/scroll; H and clicks disabled; physical board HID remains active",
+      "passed": true
+    },
+    {
+      "name": "three-tab navigation and editor fit mobile width",
+      "passed": true
+    },
+    {
+      "name": "1-2 ignores 03 events; neutral rendering is pixel-identical to the existing verified baseline",
+      "passed": true
+    },
+    {
+      "name": "1-1 remains reachable through the unchanged navigation structure",
+      "passed": true,
+      "api": [
+        "snapshot",
+        "getConfig",
+        "flow"
+      ]
+    }
+  ],
+  "errors": []
+}

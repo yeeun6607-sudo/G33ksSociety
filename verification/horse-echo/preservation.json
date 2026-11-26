@@ -1,0 +1,7 @@
+{
+  "changed": [
+    "src/horse/renderer.js",
+    "src/horse/HorseApp.jsx"
+  ],
+  "other_chapters_sensors_and_media_unchanged": true
+}

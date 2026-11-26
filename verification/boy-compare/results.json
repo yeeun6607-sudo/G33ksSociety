@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-16T20:22:58.903Z",
+  "browser": "157.0.8103.78",
+  "platform": "darwin",
+  "results": [
+    {
+      "name": "original canvas preserved exactly; third admin tab opens isolated B variant",
+      "passed": true
+    },
+    {
+      "name": "green circle and six points remain in exhibition with development UI hidden",
+      "passed": true,
+      "greenPixels": 4571
+    },
+    {
+      "name": "nine-second morph and late body motion retain a solid RGB(0,0,0) background",
+      "passed": true,
+      "samples": [
+        {
+          "stage": "early",
+          "smile": 0.048584889160496636,
+          "body": 0
+        },
+        {
+          "stage": "mid",
+          "smile": 0.4169766805487184,
+          "body": 0
+        },
+        {
+          "stage": "laugh",
+          "smile": 1,
+          "body": 0.9257165784372617
+        },
+        {
+          "stage": "body",
+          "smile": 1,
+          "body": 0.9999977619467246
+        }
+      ],
+      "renderer": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "mosh": 0,
+        "folds": 0,
+        "variant": "compare"
+      }
+    },
+    {
+      "name": "release restores original neutral and sensor graphic pixel-for-pixel",
+      "passed": true
+    },
+    {
+      "name": "isolated late body deformation changes torso pixels while head and background stay fixed",
+      "passed": true,
+      "bodyDiff": 18.011354166666667,
+      "headDiff": 0,
+      "bgDiff": 0
+    },
+    {
+      "name": "B settings persist and its uploaded images do not alter original A",
+      "passed": true
+    },
+    {
+      "name": "three-tab navigation and variant editor fit mobile width",
+      "passed": true
+    },
+    {
+      "name": "morph correspondence and both textures survive GPU context restoration",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "physicalHardwareTested": false
+}

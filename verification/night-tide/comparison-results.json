@@ -1,0 +1,24 @@
+{
+  "reference": "/Users/user/Downloads/KakaoTalk_Video_2026-11-17-02-24-22.mp4",
+  "referenceDuration": 14.266667,
+  "observationInterval": [
+    0,
+    10.5
+  ],
+  "comparison": "qualitative simultaneous video, not optical-flow fit",
+  "presetApplied": true,
+  "tileIdsPreserved": true,
+  "scanDisabledOnlyInTest": true,
+  "settings": {
+    "direction": 90,
+    "strength": 42,
+    "speed": 28,
+    "cohesion": 0.88,
+    "scale": 210,
+    "evolution": 0.035,
+    "elongation": 3.8,
+    "ridge": 0.8,
+    "showField": false
+  },
+  "errors": []
+}

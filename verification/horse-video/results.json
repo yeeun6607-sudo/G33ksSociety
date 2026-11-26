@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "results": [
+    "Provided 1920×1080, 6.04s video autoplays locally",
+    "Frozen-frame comparison: unchanged horse, background excluded, original RGB in parallel trails",
+    "Video continues during HIT accumulation and IDLE contraction",
+    "Full video loop continues without replacing the last decoded frame with black",
+    "Controls saved; video upload persists; bad upload preserves current playback; source restore works",
+    "Exhibition resumes paused preview and retains hardware HIT/IDLE with UI hidden",
+    "Shared navigation remains intact and video renderer is disposed on exit"
+  ],
+  "proof": {
+    "foregroundChanged": 0,
+    "trailChanged": 77380,
+    "backgroundChanged": 0,
+    "exact": 146,
+    "bad": 0,
+    "rows": 524
+  },
+  "lastPlayback": {
+    "state": "IDLE",
+    "count": 0,
+    "length": 0,
+    "target": 0,
+    "density": 0,
+    "ready": true,
+    "lines": 0,
+    "drawMs": 0,
+    "sampleX": 1915,
+    "sampledRows": 508,
+    "rect": {
+      "x": -100,
+      "y": 270,
+      "w": 1440,
+      "h": 810,
+      "scale": 0.75
+    },
+    "matte": {
+      "removed": 65718,
+      "total": 129600
+    },
+    "width": 1920,
+    "height": 1080,
+    "mediaTime": 5.208333,
+    "duration": 6.041667,
+    "videoPaused": false,
+    "frameCount": 268,
+    "loopCount": 1,
+    "fps": 24,
+    "processMs": 12.700000002980232
+  },
+  "errors": [],
+  "external": []
+}

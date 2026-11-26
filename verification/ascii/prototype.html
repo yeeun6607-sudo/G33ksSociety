@@ -1,0 +1,3 @@
+<!doctype html><html><body style="margin:0;background:#080c0b"><canvas width="1920" height="1080" style="width:100vw;height:100vh;object-fit:contain"></canvas><video muted playsinline style="display:none"></video><script type="module">
+import {AsciiRenderer} from '/src/ascii/renderer.js';import {normalize} from '/src/ascii/config.js';window.r=new AsciiRenderer(document.querySelector('canvas'),document.querySelector('video'),normalize(),()=>{},console.error);await r.load('/ascii/source.mp4');r.video.pause();r.video.currentTime=10;await new Promise(resolve=>r.video.onseeked=resolve);r.textureDirty=true;r.draw();window.ready=true;
+</script></body></html>

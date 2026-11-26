@@ -1,0 +1,7 @@
+{
+  "changed": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/audio.js"
+  ],
+  "audio_files_volumes_offsets_visuals_tracking_other_chapters_unchanged": true
+}

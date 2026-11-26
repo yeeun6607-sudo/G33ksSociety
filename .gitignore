@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.tools-venv/
+.DS_Store
+*.log
+verification/*.png
+verification/*.webm
+
+/deliverables/
+/dist/
+/node_modules/
+.env
+.env.*
+.DS_Store

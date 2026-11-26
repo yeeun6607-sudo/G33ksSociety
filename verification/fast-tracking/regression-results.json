@@ -1,0 +1,60 @@
+{
+  "platform": "darwin",
+  "physicalHardwareTested": false,
+  "checks": [
+    "Delayed audio package: one exhibition click resumes context, waits for both decoded BGM, enters fullscreen; repeat activation creates no duplicate source",
+    "20 alternating tracker swipes per mode (40 total), exactly 20 onsets each, both directions; diagnostic UI hidden in exhibition",
+    "Both actual BGM play beyond full loop lengths using same sources; original audio settings preserved; 10 rapid swipes one source; natural EOF, 3s idle/.8s fade/cancel verified",
+    "Suspended audio reports warning and resumes via existing button; sink change warns; reload starts one context only",
+    "Boy: delayed MP3 decoded before exhibition, silent preparation, one serial port at 115200 maintained across fullscreen, existing smile sync and no duplicate laughter on repeated START, END fade/rapid resume and TEST LAUGH",
+    "Horse: delayed OGG ready at exhibition start, 10 serial HITs each restart one voice, .2s duplicate suppression unchanged, IDLE fades, fullscreen keeps same COM connection"
+  ],
+  "errors": [],
+  "external": [],
+  "audio": {
+    "initial": {
+      "bgm2Playing": true,
+      "bgm2Starts": 1,
+      "bgm2Gain": 0.05887041613459587,
+      "muted": false,
+      "musicState": "STOPPED",
+      "lastSwipeAt": null,
+      "swipePosition": 0,
+      "envelopeGain": 1,
+      "startOffset": 0,
+      "swipeDuration": 3.6585625,
+      "state": "running",
+      "bgmStarts": 1,
+      "swipeStarts": 0,
+      "bgmPlaying": true,
+      "swipePlaying": false,
+      "ducked": false,
+      "bgmGain": 0.04479270428419113,
+      "bgmTime": 0.19733333333333336,
+      "loopDuration": 22.8323125,
+      "sourceDuration": 22.8923125
+    },
+    "continuous": {
+      "starts": 1,
+      "offset": 2.88,
+      "same": true
+    },
+    "loops": {
+      "same": true,
+      "elapsed": 25.813333333333336,
+      "durations": [
+        22.8323125,
+        8.728020833333334
+      ],
+      "loops": [
+        true,
+        true
+      ],
+      "starts": [
+        1,
+        1
+      ]
+    }
+  },
+  "passed": true
+}

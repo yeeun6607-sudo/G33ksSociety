@@ -1,0 +1,12 @@
+{
+  "unitTests": 16,
+  "browserTests": 19,
+  "build": "passed",
+  "pixelControls": "passed",
+  "pixelSettingsReload": "passed",
+  "defaultPixelSize": 4,
+  "defaultTickRate": 8,
+  "video": "pixel-motion.webm",
+  "platform": "macOS Chrome",
+  "physicalHardwareTested": false
+}

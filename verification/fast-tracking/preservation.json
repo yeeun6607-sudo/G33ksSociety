@@ -1,0 +1,11 @@
+{
+  "backup": "/Users/user/Desktop/graduation_1116-before-fast-tracking-20261119-110806",
+  "changed": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/config.js",
+    "src/ascii/tracking.js"
+  ],
+  "allOtherBaselineFilesIdentical": true,
+  "distIdentical": true,
+  "newZipCreated": false
+}

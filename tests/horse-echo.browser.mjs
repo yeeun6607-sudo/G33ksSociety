@@ -1,0 +1,25 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const page=await browser.newPage({viewport:{width:1920,height:1080}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+// Reference files are injected in this isolated test only; project assets are not replaced.
+for(const [key,time] of [['rearing','05'],['turning','06']]) await page.route(`**/horse/horse_${key}.png`,route=>route.fulfill({path:`/Users/user/Downloads/Generated Image November 18, 2026 - 6_${time}AM.jpg`,contentType:'image/jpeg'}));
+await page.goto('http://127.0.0.1:5173/?work=horse');
+await page.waitForFunction(()=>window.__HORSE__?.snapshot().posesReady);
+const snap=()=>page.evaluate(()=>window.__HORSE__.snapshot());
+const shot=async name=>{const data=await page.locator('.horse-stage canvas').evaluate(c=>c.toDataURL().split(',')[1]);await fs.writeFile(`verification/horse-echo/${name}.png`,Buffer.from(data,'base64'));};
+await shot('idle');
+await page.getByRole('button',{name:/TEST HIT/}).click();
+await page.waitForTimeout(110); await shot('impact');assert.equal((await snap()).pose,'rearing');
+await page.waitForTimeout(240);await shot('rearing');
+await page.getByRole('button',{name:/TEST HIT/}).click();await page.waitForTimeout(250);await shot('turning');assert.equal((await snap()).pose,'turning');
+await page.evaluate(()=>{for(let i=0;i<15;i++)window.__HORSE__.renderer.hit();});
+assert.equal((await snap()).echoes,10); await shot('accumulated');
+const frames=(await snap()).frameCount;
+await page.getByRole('button',{name:/TEST IDLE/}).click();await page.waitForTimeout(2800);
+assert.equal((await snap()).state,'IDLE');assert.ok((await snap()).frameCount>frames);await shot('restored');
+assert.deepEqual(errors,[]);
+await fs.writeFile('verification/horse-echo/result.json',JSON.stringify({passed:true,referenceAssetsMocked:true,snapshot:await snap()},null,2));
+await browser.close();console.log('Motion Echo browser test passed (reference image routes only)');

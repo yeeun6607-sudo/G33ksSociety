@@ -1,0 +1,7 @@
+{
+  "targetFps": 15,
+  "measured": "15 FPS",
+  "tiles": 400,
+  "expectedTiles": 400,
+  "passed": true
+}

@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import vm from 'node:vm';import {readFileSync} from 'node:fs';
+const scope={self:{}};vm.runInNewContext(readFileSync('public/ascii/palm-motion.js','utf8'),scope);const Tracker=scope.self.PalmMotion;
+const w=144,h=108,cx=52,cy=50;
+function pixels(pos=cx,pan=0,extra=false){const gray=new Uint8Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const u=x-pan;gray[y*w+x]=(u*43+y*19+(u*y)%157)&255;if(Math.abs(x-pos)<=10&&Math.abs(y-cy)<=12)gray[y*w+x]=((x-pos+16)*23+y*51+((x-pos+15)*y)%177)&255;if(extra&&x>100)gray[y*w+x]=217;}return gray;}
+const hand=Array.from({length:21},(_,i)=>({x:(cx+(i===5?-7:i===17?7:0))/w,y:cy/h}));
+test('only an anchored horizontal image translation can move the palm',()=>{const p=new Tracker();assert.equal(p.match(pixels(64),w,h,40),null);p.observe(pixels(),w,h,[hand],1);assert.equal(p.match(pixels(),w,h,41),null);assert.equal(p.match(pixels(cx,0,true),w,h,81),null);assert.ok(p.match(pixels(64),w,h,121));assert.equal(p.match(pixels(70),w,h,400),null);});
+test('camera pan, ambiguous texture and multiple hands disable the patch',()=>{const p=new Tracker();p.observe(pixels(),w,h,[hand],1);assert.equal(p.match(pixels(62,10),w,h,41),null);p.observe(pixels(),w,h,[hand,hand],80);assert.equal(p.match(pixels(65),w,h,120),null);p.observe(new Uint8Array(w*h),w,h,[hand],140);assert.equal(p.anchor,null);});

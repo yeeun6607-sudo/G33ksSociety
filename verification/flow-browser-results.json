@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "metrics": {
+    "nearCoherence": 0.7903696649008268,
+    "farCoherence": 0.01617700176051743,
+    "maxDisplacement": 34.28521579052355,
+    "meanPath": 137.79566422443796
+  },
+  "anchorStable": true,
+  "controlsAndReload": true,
+  "scanDisabledForObservation": true,
+  "nightTideCompared": true,
+  "referenceStatus": "KakaoTalk_Video_2026-11-17-02-24-22.mp4; qualitative sea-ridge comparison, not pixel-identical reproduction",
+  "errors": []
+}

@@ -1,0 +1,9 @@
+{
+  "changed": [
+    "src/ascii/AsciiApp.jsx",
+    "src/ascii/config.js",
+    "src/ascii/storage.js"
+  ],
+  "audio_original_bytes_preserved": true,
+  "tracking_physics_rendering_other_chapters_unchanged": true
+}

@@ -1,0 +1,60 @@
+{
+  "platform": "darwin",
+  "browser": "157.0.8103.78",
+  "samples": [
+    {
+      "name": "early",
+      "renderer": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "mosh": 0.3167567610770142,
+        "folds": 0,
+        "variant": "compare"
+      },
+      "smile": 0.04604995693745953
+    },
+    {
+      "name": "mid",
+      "renderer": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "mosh": 1.25,
+        "folds": 0,
+        "variant": "compare"
+      },
+      "smile": 0.4032786494295082
+    },
+    {
+      "name": "laugh",
+      "renderer": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "mosh": 0,
+        "folds": 0,
+        "variant": "compare"
+      },
+      "smile": 1
+    },
+    {
+      "name": "body",
+      "renderer": {
+        "vertices": 33017,
+        "indices": 195840,
+        "contextLost": false,
+        "fps": 60,
+        "mosh": 0,
+        "folds": 0,
+        "variant": "compare"
+      },
+      "smile": 1
+    }
+  ],
+  "restoredExactly": true,
+  "errors": []
+}

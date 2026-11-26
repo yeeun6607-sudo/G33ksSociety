@@ -1,0 +1,32 @@
+{
+  "loop": {
+    "source": true,
+    "duration": 22.8323125,
+    "sourceDuration": 22.8923125
+  },
+  "later": {
+    "state": "running",
+    "bgmStarts": 1,
+    "swipeStarts": 3,
+    "bgmPlaying": true,
+    "swipePlaying": false,
+    "ducked": false,
+    "bgmGain": 0.3499999940395355,
+    "bgmTime": 0.7036875000000009,
+    "loopDuration": 22.8323125,
+    "sourceDuration": 22.8923125
+  },
+  "final": {
+    "state": "running",
+    "bgmStarts": 1,
+    "swipeStarts": 4,
+    "bgmPlaying": true,
+    "swipePlaying": true,
+    "ducked": true,
+    "bgmGain": 0.1519535779953003,
+    "bgmTime": 0.7783541666666665,
+    "loopDuration": 22.8323125,
+    "sourceDuration": 22.8923125
+  },
+  "errors": []
+}

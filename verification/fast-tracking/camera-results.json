@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "browser": "157.0.8103.79",
+  "platform": "darwin",
+  "physicalWebcamTested": false,
+  "input": "Chromium fake webcam device with a translated real hand photograph; actual getUserMedia and MediaPipe CPU worker",
+  "tracked": {
+    "render": {
+      "particles": 7020,
+      "active": 833,
+      "maxDisplacement": 15.534746248450666,
+      "state": "SWIPE",
+      "ready": true,
+      "fps": 60,
+      "cpuMs": 0.14278807074170705,
+      "gpuMs": 4.6685,
+      "mediaTime": 2.375,
+      "duration": 70.058667,
+      "paused": false,
+      "videoFrames": 58,
+      "loops": 0,
+      "grid": {
+        "columns": 156,
+        "rows": 45
+      },
+      "contextLost": false,
+      "width": 1920,
+      "height": 1080
+    },
+    "camera": {
+      "state": "TRACKING",
+      "connected": true,
+      "hands": 2,
+      "error": "",
+      "captureWidth": 640,
+      "captureHeight": 480,
+      "requestedFps": 20,
+      "label": "/var/folders/dl/xm8gb8lx2tj5xvfwqjdy4d1r0000gn/T/ascii-hand-camera.y4m",
+      "cameraFps": 20,
+      "inferenceFps": 20,
+      "detectionRate": 100,
+      "missingFrames": 0,
+      "averageInferenceMs": 45.21666666687954,
+      "resultAgeMs": 48.70000000074515,
+      "inferenceMs": 47,
+      "score": 0.9499713182449341,
+      "speed": 126.19971372550063,
+      "x": 1558.8738067526187,
+      "y": 448.5069311530258,
+      "dx": 0.43975297079987286,
+      "dy": 6.294643491546481,
+      "distance": 1030.0564538042265,
+      "gesture": {
+        "reason": "인식한 스와이프 추적 중",
+        "direction": "RIGHT",
+        "travel": 0,
+        "speed": 126.19971372550063,
+        "cooldownLeft": 0,
+        "onset": false,
+        "accepted": 6,
+        "recovered": false
+      },
+      "trackingFps": 20
+    },
+    "hands": 2
+  },
+  "afterDisconnect": {
+    "t": 4.610817,
+    "paused": false,
+    "camera": "ERROR"
+  },
+  "external": [],
+  "missing": [],
+  "errors": []
+}

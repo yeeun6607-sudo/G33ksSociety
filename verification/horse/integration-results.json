@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "externalRequests": [],
+  "sharedReceiver": "Chapter 1-1 InputController",
+  "chapters": [
+    "01,PREV → archive only",
+    "02,START / END → boy only",
+    "03,HIT / IDLE → horse only"
+  ],
+  "physicalHardwareTested": false
+}

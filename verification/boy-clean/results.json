@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "results": [
+    "New PNGs loaded with native alpha; gray/partial alpha bypasses chroma key and alpha threshold",
+    "Premultiplied filtering produces expected 50/255 gray from half-transparent 100/255 gray",
+    "Original smile timing and END restore neutral exactly",
+    "PNG upload remains PNG with transparent corner"
+  ],
+  "proof": {
+    "flags": {
+      "neutral": true,
+      "laugh": true
+    },
+    "smile": 1,
+    "restored": true,
+    "rgba": [
+      50,
+      50,
+      50,
+      255
+    ],
+    "uploadType": "image/png",
+    "corner": 0,
+    "placement": {
+      "neutral": {
+        "scale": 1.04,
+        "x": 0.055,
+        "y": 0,
+        "rotation": 0,
+        "mask": {
+          "x": 0.51,
+          "y": 0.535,
+          "rx": 0.105,
+          "ry": 0.18,
+          "rotation": 0,
+          "feather": 0.45
+        },
+        "points": [
+          [
+            0.475,
+            0.54
+          ],
+          [
+            0.525,
+            0.555
+          ],
+          [
+            0.522,
+            0.44
+          ],
+          [
+            0.551,
+            0.446
+          ],
+          [
+            0.54,
+            0.59
+          ],
+          [
+            0.5,
+            0.655
+          ]
+        ],
+        "body": {
+          "x": 0.39,
+          "y": 0.86,
+          "rx": 0.18,
+          "ry": 0.34
+        },
+        "bodyPoints": [
+          [
+            0.3,
+            0.77
+          ],
+          [
+            0.46,
+            0.79
+          ],
+          [
+            0.4,
+            0.96
+          ]
+        ],
+        "rear": {
+          "x": 0.32,
+          "y": 0.29,
+          "rx": 0.115,
+          "ry": 0.28
+        }
+      },
+      "laugh": {
+        "scale": 1.04,
+        "x": 0.055,
+        "y": 0,
+        "rotation": 0,
+        "mask": {
+          "x": 0.52,
+          "y": 0.49,
+          "rx": 0.13,
+          "ry": 0.23,
+          "rotation": 0,
+          "feather": 0.45
+        },
+        "points": [
+          [
+            0.51,
+            0.48
+          ],
+          [
+            0.55,
+            0.53
+          ],
+          [
+            0.55,
+            0.41
+          ],
+          [
+            0.58,
+            0.43
+          ],
+          [
+            0.54,
+            0.58
+          ],
+          [
+            0.51,
+            0.66
+          ]
+        ],
+        "body": {
+          "x": 0.4,
+          "y": 0.79,
+          "rx": 0.18,
+          "ry": 0.39
+        },
+        "bodyPoints": [
+          [
+            0.36,
+            0.62
+          ],
+          [
+            0.47,
+            0.75
+          ],
+          [
+            0.4,
+            0.96
+          ]
+        ],
+        "rear": {
+          "x": 0.38,
+          "y": 0.28,
+          "rx": 0.105,
+          "ry": 0.27
+        }
+      }
+    }
+  },
+  "errors": []
+}

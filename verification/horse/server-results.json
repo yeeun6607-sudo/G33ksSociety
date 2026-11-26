@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "range": "bytes=0-1023",
+      "status": 206,
+      "contentRange": "bytes 0-1023/6264541"
+    },
+    {
+      "range": "bytes=-512",
+      "status": 206,
+      "contentRange": "bytes 6264029-6264540/6264541"
+    },
+    {
+      "range": "bytes=999999999-",
+      "status": 416,
+      "contentRange": "bytes */6264541"
+    },
+    {
+      "range": "bytes=foo",
+      "status": 416,
+      "contentRange": "bytes */6264541"
+    }
+  ],
+  "head": "passed"
+}
