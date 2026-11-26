@@ -1,3 +1,4 @@
+import {publicAsset} from '../paths.js';
 import {atCameraEdge,continuesEdge,shortHorizontal} from './edgeSwipe.js';
 import {measuredForce} from './continuousForce.js';
 import {effectResult} from './swipeTrace.js';
@@ -206,7 +207,7 @@ export class HandCamera{
  startFlow(){
   this.flowWorker?.terminate();this.flowWorker=null;this.flowBusy=false;this.flowTimes=[];this.flowMs=0;this.flowError='';
   if(this.config.method!=='hybrid' && this.config.method!=='continuous')return;
-  const worker=new Worker('/ascii/swipe-flow.worker.js');this.flowWorker=worker;
+  const worker=new Worker(publicAsset('ascii/swipe-flow.worker.js'));this.flowWorker=worker;
   worker.onmessage=({data})=>{
    if(this.flowWorker!==worker)return;
    if(data.type==='edgeEvidence'){this.edgeEvidence(data);return;}
@@ -332,7 +333,7 @@ export class HandCamera{
   this.report({state:'MODEL_LOADING',connected:true,gesture:null,flowError:''});
    const video=this.config.method==='video';
    this.trace?.restart(this.config.method);
-   const worker=video?new Worker(new URL('./videoMotion.worker.js',import.meta.url),{type:'module'}):new Worker('/ascii/hand-worker.js');
+   const worker=video?new Worker(new URL('./videoMotion.worker.js',import.meta.url),{type:'module'}):new Worker(publicAsset('ascii/hand-worker.js'));
    this.worker=worker;
    worker.onmessage=({data})=>{if(worker!==this.worker)return;
     if(data.type==='ready'){clearTimeout(this.timeout);this.workerReady=true;if(this.trace)this.trace.readyAt=performance.now();this.startFlow();this.sendConfig();this.report({state:'SEARCHING',connected:true});this.pump();}

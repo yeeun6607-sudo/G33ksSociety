@@ -10,7 +10,9 @@ try{await stat(resolve(root,'index.html'));}catch{console.error('dist/index.html
 http.createServer(async(req,res)=>{
  try{
   if(req.url==='/health.json'){res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'}).end(JSON.stringify({app:'g33ks-chapter1',instance:process.env.G33KS_INSTANCE||'legacy',pid:process.pid}));return;}
-  const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  let pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  // Serve the Pages build locally too, without changing legacy exhibition URLs.
+  if(pathname.startsWith('/G33ksSociety/'))pathname=pathname.slice('/G33ksSociety'.length);
   const file=resolve(root,'.'+(pathname==='/'?'/index.html':pathname));
   if(file!==root&&!file.startsWith(root+sep)){res.writeHead(403).end();return;}
   const info=await stat(file);if(!info.isFile()){res.writeHead(404).end();return;}

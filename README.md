@@ -52,3 +52,31 @@ MediaPipe JS·WASM·손 모델을 로컬에 포함해 전시 중 인터넷이 �
 영상·오디오 업로드는 이 브라우저의 IndexedDB에 저장됩니다. 배치·마스크·재생 구간·사운드 설정은 자동 저장하며 JSON으로 내보낼 수 있습니다. JSON에는 미디어 파일이 포함되지 않습니다. 다른 전시 PC에는 원본 미디어도 함께 옮겨 업로드하세요.
 
 [1-3 실행·조율 안내](docs/HORSE.md) · [실제 캡처 누적 화면](verification/horse/chronophotography.png) · [동작 영상](verification/horse/interaction.webm) · [브라우저 검증 결과](verification/horse/results.json)
+
+
+## GitHub Pages — G33ksSociety
+
+배포 주소: https://yeeun6607-sudo.github.io/G33ksSociety/
+
+- 1-1: https://yeeun6607-sudo.github.io/G33ksSociety/?work=archive
+- 1-2: https://yeeun6607-sudo.github.io/G33ksSociety/?work=boy-compare
+- 1-3: https://yeeun6607-sudo.github.io/G33ksSociety/?work=horse
+
+프로덕션 빌드와 preview의 Vite base는 `/G33ksSociety/`입니다. 로컬 개발은 기존 `/` 및 5173 포트를 유지합니다. `src/paths.js`의 `publicAsset()`이 이미지·영상·오디오와 공개 워커 경로를 계산하며, 공개 손 추적 워커는 자신의 URL 기준으로 MediaPipe JS·WASM·모델을 불러옵니다. 기존 query 기반 작품 선택과 디자인·렌더링·센서 처리·브라우저 내 파일 교체는 유지합니다. 오프라인 전시 서버도 Pages 접두사를 처리해 기존 localhost 주소로 사용할 수 있습니다.
+
+```sh
+npm ci
+npm test
+npm run build
+npm run check:pages
+npm run check:ascii-assets
+npm run test:pages
+```
+
+`test:pages`는 설치된 Google Chrome을 사용해 세 작품을 프로덕션 하위 경로에서 확인합니다. Playwright 요청 가로채기로 빌드 파일을 제공하므로 개발 서버를 실행하지 않습니다. 실제 카메라·물리 센서는 이 검사 범위에 포함되지 않습니다.
+
+자동 배포 파일은 `.github/workflows/pages.yml`입니다. `main`에 푸시하면 의존성 설치 → 기존 테스트 → 자산 무결성 검사 → Vite 빌드 → Pages 경로 검사 → dist 배포를 수행합니다. PR은 검사·빌드만 하고, Actions의 Run workflow로도 실행할 수 있습니다. 실제 공개 미디어 파일과 일치하지 않던 ASCII 원본 영상 체크섬 기록도 갱신했습니다. 원본 영상 자체는 수정하지 않았습니다.
+
+GitHub에서 저장소 Settings → Pages → Build and deployment → Source를 **GitHub Actions**로 선택하세요. Actions가 제한된 저장소라면 공식 actions/* 실행을 허용하세요. 별도 PAT나 비밀키는 필요하지 않습니다. 이 프로젝트 파일들이 저장소 루트에 있어야 합니다. 이 로컬 수정은 아직 GitHub에 커밋·푸시하지 않았습니다.
+
+Pages는 정적 호스팅입니다. 개발용 `/__boy/laugh` 서버 저장 API는 기존 DEV 전용으로 유지하며, 공개 사이트의 음원 교체는 브라우저 저장소를 사용합니다. HTTPS에서 방문자 본인 기기의 카메라·오디오·센서 권한을 허용해야 하며, 브라우저가 지원하지 않는 장치 API는 별도 확인이 필요합니다.

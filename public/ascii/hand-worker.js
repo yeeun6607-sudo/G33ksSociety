@@ -1,6 +1,6 @@
 /* MediaPipe inference lives here so its synchronous WASM work never blocks rendering. */
-importScripts('/ascii/mediapipe/vision_bundle.js');
-importScripts('/ascii/palm-motion.js');
+importScripts(new URL('./mediapipe/vision_bundle.js',self.location.href).href);
+importScripts(new URL('./palm-motion.js',self.location.href).href);
 let detector, surface, context;
 const palm=new self.PalmMotion();
 function sample(bitmap){
@@ -14,8 +14,8 @@ function sample(bitmap){
 self.onmessage=async({data})=>{
  try{
   if(data.type==='init'){
-   const files=await Vision.FilesetResolver.forVisionTasks('/ascii/mediapipe/wasm');
-   detector=await Vision.HandLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:'/ascii/mediapipe/hand_landmarker.task',delegate:'CPU'},canvas:new OffscreenCanvas(640,480),runningMode:'VIDEO',numHands:2,minHandDetectionConfidence:data.threshold,minHandPresenceConfidence:data.presence??data.threshold,minTrackingConfidence:data.overlap??data.threshold});
+   const files=await Vision.FilesetResolver.forVisionTasks(new URL('./mediapipe/wasm',self.location.href).href);
+   detector=await Vision.HandLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:new URL('./mediapipe/hand_landmarker.task',self.location.href).href,delegate:'CPU'},canvas:new OffscreenCanvas(640,480),runningMode:'VIDEO',numHands:2,minHandDetectionConfidence:data.threshold,minHandPresenceConfidence:data.presence??data.threshold,minTrackingConfidence:data.overlap??data.threshold});
    self.postMessage({type:'ready'});
   }else if(data.type==='config'&&detector){await detector.setOptions({minHandDetectionConfidence:data.threshold,minHandPresenceConfidence:data.presence??data.threshold,minTrackingConfidence:data.overlap??data.threshold});self.postMessage({type:'configured'});
   }else if(data.type==='frame'){

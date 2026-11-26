@@ -1,3 +1,4 @@
+import {publicAsset} from '../paths.js';
 import {preloadAudio} from '../audio/activation.js';
 import React,{useRef,useEffect,useState} from 'react';
 import {Slider,Toggle} from '../components/Controls.jsx';
@@ -18,7 +19,7 @@ export function useLaugh(renderer){
   p.prepareAudio=preloadAudio(async()=>{
    let blob;try{blob=await storedImage(assetKey);}catch{}
    if(!blob){
-    const manifest=new URL('boy/audio/manifest.json',document.baseURI);
+    const manifest=new URL(publicAsset('boy/audio/manifest.json'),document.baseURI);
     const response=await fetch(manifest,{cache:'no-store'});
     const asset=await response.json();
     if(asset&&['laugh.wav','laugh.mp3'].includes(asset.file)){

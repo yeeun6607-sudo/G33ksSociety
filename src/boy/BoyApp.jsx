@@ -1,3 +1,4 @@
+import {publicAsset} from '../paths.js';
 import {startAudioExhibition} from '../audio/activation.js';
 import React,{useEffect,useRef,useState} from 'react';
 import AdminBar from '../components/AdminBar.jsx';
@@ -8,7 +9,7 @@ import {COMPARE_KEY,cloneCompare,normalizeCompare} from './compare/config.js';
 import {CompareRenderer} from './compare/renderer.js';
 import {useLaugh} from './useLaugh.jsx';
 import './boy.css';
-const defaultImages={neutral:'/boy/boy_neutral_clean.png',laugh:'/boy/boy_smile_clean.png'};
+const defaultImages={neutral:publicAsset('boy/boy_neutral_clean.png'),laugh:publicAsset('boy/boy_smile_clean.png')};
 const names=['볼 · 안쪽','볼 · 바깥쪽','눈 · 안쪽','눈 · 바깥쪽','입꼬리','턱 윤곽'];
 const load=(key,normalize,clone)=>{try{return normalize(JSON.parse(localStorage.getItem(key)));}catch{return clone();}};
 function download(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000);}

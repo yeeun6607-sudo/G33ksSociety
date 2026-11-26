@@ -19,7 +19,9 @@
     "test:horse": "node tests/horse.browser.mjs",
     "test:horse-integration": "node tests/horse-integration.browser.mjs",
     "test:ascii-camera": "node tests/ascii-camera.browser.mjs",
-    "check:ascii-assets": "node scripts/check-ascii-assets.mjs"
+    "check:ascii-assets": "node scripts/check-ascii-assets.mjs",
+    "check:pages": "node scripts/check-pages.mjs",
+    "test:pages": "node tests/pages.browser.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

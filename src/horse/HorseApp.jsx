@@ -1,3 +1,4 @@
+import {publicAsset} from '../paths.js';
 import {preloadAudio,startAudioExhibition} from '../audio/activation.js';
 import React,{useEffect,useRef,useState} from 'react';
 import AdminBar from '../components/AdminBar.jsx';
@@ -10,7 +11,7 @@ import {HorseAudio} from './audio.js';
 import {readAsset,writeAsset} from './storage.js';
 import './horse.css';
 const initial=()=>{let raw;try{raw=JSON.parse(localStorage.getItem(SETTINGS_KEY));}catch{}const config=normalize(raw);if(typeof raw?.input?.keyboardTests!=='boolean')config.input.keyboardTests=/Mac/i.test(navigator.platform);return config;};
-const defaults={fragmentIdleVideo:'/horse/stretch-source.mp4',actionVideo:'/horse/awakening-source.mp4',stretchVideo:'/horse/stretch-source.mp4',neigh:'/horse/neigh.ogg',hit:null};
+const defaults={fragmentIdleVideo:publicAsset('horse/stretch-source.mp4'),actionVideo:publicAsset('horse/awakening-source.mp4'),stretchVideo:publicAsset('horse/stretch-source.mp4'),neigh:publicAsset('horse/neigh.ogg'),hit:null};
 function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 export default function HorseApp(){
   const [config,setConfig]=useState(initial),[exhibit,setExhibit]=useState(new URLSearchParams(location.search).get('mode')==='exhibit');

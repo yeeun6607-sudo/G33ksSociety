@@ -3,7 +3,7 @@
   "sdk": "@mediapipe/tasks-vision 1.2.3",
   "model": "hand_landmarker/float16/1",
   "sha256": {
-    "source.mp4": "2c5b154a687af6548724dce42c81fb529366079b174549aa95b7e5facbb6c0fe",
+    "source.mp4": "0b9afd07d97f1b9808fd2ee16851211609355888c7cc6b495ef96529648b0237",
     "mediapipe/vision_bundle.js": "9c2d4373d0f50dfcc91b07b6a884a74c42e163e067757b40fcf24b0edf800f3d",
     "mediapipe/wasm/vision_wasm_internal.js": "2aa5fd3fdd3d8208cd7587df0bb19fb6925c4ea16a76dd025aedc1f64d6a6309",
     "mediapipe/wasm/vision_wasm_internal.wasm": "225bc06c0f51a9cf31fea0e9e0b0243e9e01fb5ef332cc1a7fa6656dbdfdaabf",
